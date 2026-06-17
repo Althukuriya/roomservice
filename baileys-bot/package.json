@@ -1,0 +1,15 @@
+{
+  "name": "hotel-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp notification bot for hotel room service orders",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "baileys": "github:WhiskeySockets/Baileys",
+    "express": "5.2.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
